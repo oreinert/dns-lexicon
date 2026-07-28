@@ -133,6 +133,7 @@ Lexicon currently supports 90 providers:
 .. _digitalocean: https://developers.digitalocean.com/documentation/v2/#create-a-new-domain
 .. _dinahosting: https://en.dinahosting.com/api
 .. _directadmin: https://www.directadmin.com/features.php?id=504
+.. _dns24: https://www.dns24.ch
 .. _dnsimple: https://developer.dnsimple.com/v2/
 .. _dnsmadeeasy: https://api-docs.dnsmadeeasy.com/?version=latest
 .. _dnspark: https://dnspark.zendesk.com/entries/31210577-rest-api-dns-documentation
